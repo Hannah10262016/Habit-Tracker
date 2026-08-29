@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Princess Habit Kingdom</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Floating Decorations -->
+    <div class="flower flower1">🌸</div>
+    <div class="flower flower2">🌸</div>
+    <div class="flower flower3">🌸</div>
+
+    <div class="butterfly butterfly1">🦋</div>
+    <div class="butterfly butterfly2">🦋</div>
+
+    <div id="sparkle-container"></div>
+
+    <!-- Main App -->
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>👑 Princess Habit Kingdom 👑</h1>
+
+            <div class="hero-mascot">
+                <div class="unicorn">🦄</div>
+
+                <h2>Meet Sparkle the Unicorn!</h2>
+
+                <p>
+                    Complete habits, collect magical gems,
+                    unlock fruit badges, and raise your dragon!
+                </p>
+            </div>
+        </header>
+
+        <!-- Avatar -->
+        <section class="avatar-section">
+
+            <h3>Choose Your Avatar</h3>
+
+            <select id="avatarSelect">
+                <option>👸</option>
+                <option>🧚</option>
+                <option>🦄</option>
+                <option>🐰</option>
+                <option>🐱</option>
+                <option>🐶</option>
+            </select>
+
+            <div id="avatarDisplay">
+                👸
+            </div>
+
+        </section>
+
+        <!-- Stats -->
+        <section class="stats">
+
+            <div class="card">
+                <h3>💎 Gems</h3>
+                <span id="gems">0</span>
+            </div>
+
+            <div class="card">
+                <h3>⭐ Level</h3>
+                <span id="level">1</span>
+            </div>
+
+            <div class="card">
+                <h3>🔥 Streak</h3>
+                <span id="streak">0</span>
+            </div>
+
+        </section>
+
+        <!-- XP Bar -->
+        <section class="xp-section">
+
+            <h3>🌈 Rainbow Progress</h3>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+        </section>
+
+        <!-- Dragon Pet -->
+        <section class="pet-section">
+
+            <h2>🐉 My Dragon</h2>
+
+            <div id="pet">
+                🥚
+            </div>
+
+            <p id="petMessage">
+                Your dragon egg is waiting to hatch!
+            </p>
+
+        </section>
+
+        <!-- Habit Input -->
+       <section class="habit-input">
+
+            <input
+                type="text"
+                id="habitInput"
+                placeholder="✨ Enter a magical habit..."
+            >
+
+            <button id="addHabitBtn">
+                ➕ Add Habit
+            </button>
+
+            <button id="removeHabitBtn">
+                🗑️ Remove Habit
+            </button>
+
+        </section>
+
+        <!-- Habits -->
+        <section class="habit-section">
+
+            <h2>🌸 Today's Habits</h2>
+
+            <ul id="habitList"></ul>
+
+        </section>
+
+        <!-- Badges -->
+        <section class="badge-section">
+
+            <h2>🍓 Fruit Badges</h2>
+
+            <div id="badges">
+                <!-- Added by JS -->
+            </div>
+
+        </section>
+
+        <!-- Calendar -->
+        <section class="calendar-section">
+
+            <h2>📅 Habit Calendar</h2>
+
+            <div class="calendar-header">
+
+                <button id="prevMonth">
+                    ◀
+                </button>
+
+                <h3 id="monthYear">
+                    June 2026
+                </h3>
+
+                <button id="nextMonth">
+                    ▶
+                </button>
+
+            </div>
+
+            <div class="calendar">
+
+                <div class="calendar-days">
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                </div>
+
+                <div id="calendarGrid">
+                    <!-- JS creates days -->
+                </div>
+
+            </div>
+
+            <!-- Date Details -->
+            <div class="date-details">
+
+                <h3 id="selectedDateTitle">
+                    Click a date to see completed habits
+                </h3>
+
+                <ul id="selectedDateHabits"></ul>
+
+            </div>
+
+        </section>
+
+        <!-- Daily Quest -->
+        <section class="quest-section">
+
+            <h2>✨ Daily Quest</h2>
+
+            <div class="quest-card">
+
+                Complete 3 habits today to earn
+                <strong>20 bonus gems!</strong>
+
+            </div>
+
+        </section>
+
+        <!-- Achievement Area -->
+        <section class="achievement-section">
+
+            <h2>🏆 Achievements</h2>
+
+            <div id="achievementList">
+
+                <div class="achievement">
+                    🌱 Beginner Princess
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                💖 Built with magic, sparkles, and good habits 💖
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- Sound Effects -->
+    <audio id="ding">
+        <source src="ding.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="reward">
+        <source src="reward.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Confetti Layer -->
+    <div id="confetti-container"></div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
